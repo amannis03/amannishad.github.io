@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aman Nishad – Cybersecurity, GRC and builder of underwater robots</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Space+Mono:wght@400;700&family=Figtree:wght@400;500;700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--bg:#0d2a1f;--surface:#143828;--ink:#f3ecd4;--muted:#a8c0ad;--line:#2d5a44;--shadow:#04130d;--on:#08201a;--c1:#6fcf97;--c2:#ef7d4a;--c3:#f2b830;--c4:#e59ab4;--c5:#5fb7c9;--navy:#08201a;--hl:#f2b830;
+--mono:"Space Mono",ui-monospace,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#efe6cf;--surface:#fbf5e3;--ink:#12301f;--muted:#47624f;--line:#c9bd9c;--shadow:#12301f;--on:#fbf5e3;--c1:#2c7a4b;--c2:#c04a18;--c3:#b4820a;--c4:#a23f67;--c5:#287b90}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth;background:var(--navy)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;font-size:18px;line-height:1.65;transition:background .3s,color .3s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:20}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif}
+nav,button,.btn,.chip,.tag,.meta,.tool,.hint{font-family:var(--mono)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:19;background:var(--navy);color:#c9dccb;border-bottom:2px solid #1c4535}
+nav .wrap{display:flex;align-items:center;gap:2px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{white-space:nowrap;text-decoration:none;font-size:.82rem;font-weight:700;padding:6px 11px;border-radius:6px}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+nav .gap{margin-left:auto}
+nav a.pill{background:var(--hl);color:var(--navy);flex:none}
+nav a.pill:hover{background:#fff}
+#theme{flex:none;margin-left:8px;display:grid;place-items:center;width:36px;height:36px;border:2px solid #4b7a63;background:transparent;color:#f3ecd4;border-radius:8px;padding:0;cursor:pointer}
+#theme:hover{border-color:var(--hl);color:var(--hl)}
+.hero{position:relative;background:var(--navy);color:#f3ecd4;overflow:hidden;padding:88px 0 96px;min-height:78vh;display:flex;align-items:center}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px);pointer-events:none}
+#sea{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.hero .wrap{position:relative;z-index:1;width:100%;pointer-events:none}
+.hero .wrap>*{pointer-events:auto}
+h1{font-size:clamp(3.8rem,14vw,9.5rem);line-height:.9;font-weight:800;letter-spacing:-.035em;margin:0 0 28px}
+h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
+h1 .l>span{display:inline-block}
+.js h1 .l>span{transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.js h1 .l:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(1.25rem,2.8vw,1.75rem);font-weight:500;max-width:27em;margin:0 0 12px;line-height:1.35}
+.sub{color:#a8c0ad;max-width:34em;margin:0 0 30px}
+.hint{font-size:.78rem;color:#7fa38c;margin:22px 0 0}
+.btn{display:inline-block;font-weight:700;font-size:.9rem;padding:12px 22px;border-radius:8px;border:2px solid currentColor;text-decoration:none;cursor:pointer;background:transparent;color:inherit;box-shadow:4px 4px 0 rgba(0,0,0,.45);transition:transform .15s,box-shadow .15s,background .2s,color .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(0,0,0,.5)}
+.hero .btn,.contact .btn{color:#f3ecd4}
+.btn.p{background:var(--hl);border-color:var(--hl);color:var(--navy)!important}
+.hero .btn:not(.p):hover,.contact .btn:not(.p):hover{background:#f3ecd4;color:var(--navy)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+section{padding:84px 0 0}
+h2{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;letter-spacing:-.025em;line-height:1;margin:0 0 12px}
+.lede{color:var(--muted);margin:0 0 30px;max-width:36em}
+.k1{--k:var(--c1)}.k2{--k:var(--c2)}.k3{--k:var(--c4)}.k4{--k:var(--c5)}.k5{--k:var(--c3)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;align-items:start}
+.about p{margin:0 0 1em;max-width:32em;font-size:1.1rem}
+.edu{display:grid;gap:16px}
+.edu div,.card,.honor,.certs li{background:color-mix(in srgb,var(--k) 12%,var(--surface));border:2px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:5px 5px 0 var(--shadow);transition:transform .15s,box-shadow .15s}
+.edu div{border-left:8px solid var(--k)}
+.edu b{font-family:"Fraunces",Georgia,serif;font-weight:800;display:block;font-size:1.15rem;line-height:1.3}
+.edu span{color:var(--muted);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{font-size:.8rem;font-weight:700;border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 14px;border-radius:8px;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.card[hidden],.tool[hidden],.certs li[hidden]{display:none}
+.card,.honor{border-top:8px solid var(--k)}
+.card:hover,.honor:hover,.certs li:hover,.edu div:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--shadow)}
+.card h3,.honor h3{font-size:1.35rem;font-weight:800;margin:0 0 4px;line-height:1.2}
+.meta{font-size:.78rem;color:var(--muted);margin:0 0 10px;line-height:1.5}
+.card p:last-child{margin:0;font-size:1rem;line-height:1.55}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;background:var(--k);color:var(--on);padding:2px 10px;border-radius:6px;margin-bottom:10px}
+.k5 .tag{color:#08201a}
+.honors{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.place{display:block;font-family:"Fraunces",Georgia,serif;font-size:4.4rem;font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--k);margin-bottom:6px}
+.honor .meta{margin:0}
+.feat{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:center}
+.feat h3{font-size:clamp(1.6rem,4vw,2.3rem)}
+.feat p:last-child{font-size:1.08rem}
+.rov{width:100%;max-width:340px;justify-self:center;color:var(--k)}
+.rov .bob{animation:bob 4.5s ease-in-out infinite;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.tl{position:relative;padding-left:32px;border-left:4px solid var(--line);margin-left:6px}
+.tl article{position:relative;padding-bottom:32px}
+.tl article:last-child{padding-bottom:0}
+.tl article::before{content:"";position:absolute;left:-42px;top:6px;width:18px;height:18px;border-radius:4px;background:var(--k);border:3px solid var(--bg);transform:rotate(45deg)}
+.tl h3{font-size:1.45rem;font-weight:800;margin:0;line-height:1.2}
+.tl p{margin:0;max-width:40em}
+.tl .meta{margin:3px 0 8px}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tool{font-size:.85rem;font-weight:700;padding:8px 15px;border-radius:8px;border:2px solid var(--k);background:color-mix(in srgb,var(--k) 14%,var(--surface))}
+.tool[data-c="cyber"]{--k:var(--c1)}.tool[data-c="it"]{--k:var(--c5)}
+.certs{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.certs li{border-left:8px solid var(--k)}
+.certs li[data-c="gov"]{--k:var(--c4)}.certs li[data-c="sec"]{--k:var(--c1)}.certs li[data-c="net"]{--k:var(--c5)}
+.certs strong{display:block;font-family:"Fraunces",Georgia,serif;font-weight:800;line-height:1.3}
+.certs span{color:var(--muted);font-size:.95rem}
+.contact{margin-top:96px;background:var(--navy);color:#f3ecd4;padding:84px 0;border-top:2px solid #1c4535}
+.contact h2{font-size:clamp(3rem,10vw,6.5rem)}
+.contact .lede{color:#a8c0ad}
+footer{background:var(--navy);color:#7fa38c;padding:0 0 40px;font-size:.9rem}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js h1 .l>span{transform:none;animation:none}.js .rv{opacity:1;transform:none;transition:none}.rov .bob{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="https://github.com/amannis03" rel="noopener">GitHub</a>
+<a href="#about">About</a><a href="#builds">Builds</a><a href="#honors">Honors</a><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#certs">Certifications</a>
+<a class="gap" href="https://www.linkedin.com/in/aman-nishad-3b4790238" rel="noopener">LinkedIn</a>
+<a class="pill" href="mailto:amann2803@gmail.com">Email me</a>
+<button id="theme" type="button" aria-label="Switch between light and dark mode" title="Light / dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></nav>
+
+<header class="hero">
+<canvas id="sea" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1 aria-label="Aman Nishad"><span class="l"><span>Aman</span></span><span class="l"><span>Nishad</span></span></h1>
+<p class="lead">Cybersecurity and GRC by training, builder by habit. Underwater robots, IoT and dashboards along the way.</p>
+<p class="sub">Based in Christchurch, starting a Master’s in Business Information Systems at the University of Canterbury in 2027.</p>
+<div class="actions">
+<a class="btn p" href="https://github.com/amannis03" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/aman-nishad-3b4790238" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:amann2803@gmail.com">Email me</a>
+</div>
+<p class="hint">Tap the sonar screen to send a ping.</p>
+</div>
+</header>
+
+<main>
+<section id="about"><div class="wrap">
+<div class="about">
+<div>
+<h2>Hi, I’m Aman.</h2>
+<p>I started out in the security operations room, triaging alerts and chasing down phishing. Then I moved toward the work that decides what those alerts should mean: policies, risk and control frameworks.</p>
+<p>Away from the screen I build things, mostly underwater robots with my university teams. I’m starting a Master’s in Business Information Systems in 2027 to bring security, data and AI closer to how organisations actually run, and I’m aiming for Security Management and GRC Lead roles.</p>
+</div>
+<div class="edu">
+<div class="k3"><b>Master of Business Information Systems</b><span>University of Canterbury, Christchurch. Starting 2027.</span></div>
+<div class="k1"><b>BTech, Computer Science and Engineering</b><span>MAHE Dubai, graduated 2025</span></div>
+</div>
+</div>
+</div></section>
+
+<section id="builds"><div class="wrap">
+<h2>Things I’ve built</h2>
+<p class="lede">Competitions and projects with my teams at MAHE Dubai. I’ve worked on software, budgets, documentation and marketing.</p>
+<div class="chips" data-t=".card" role="group" aria-label="Filter builds">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="comp" aria-pressed="false">Competitions</button>
+<button class="chip" type="button" data-f="proj" aria-pressed="false">Projects</button>
+</div>
+<div class="grid">
+<article class="card feat k2" data-c="comp">
+<svg class="rov" viewBox="0 0 320 200" role="img" aria-label="Illustration of an underwater ROV"><g class="bob"><path d="M160 30 C160 10 200 10 220 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/><rect x="70" y="70" width="180" height="76" rx="26" fill="currentColor" opacity=".18" stroke="currentColor" stroke-width="4"/><rect x="108" y="46" width="104" height="30" rx="12" fill="currentColor" opacity=".35" stroke="currentColor" stroke-width="4"/><circle cx="252" cy="108" r="20" fill="var(--bg)" stroke="currentColor" stroke-width="4"/><circle cx="252" cy="108" r="8" fill="currentColor"/><circle cx="70" cy="108" r="14" fill="none" stroke="currentColor" stroke-width="4"/><path d="M96 170h128M120 146v24M200 146v24" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g></svg>
+<div><span class="tag">International award</span><h3>MATE ROV Competition 2024 and 2025</h3><p class="meta">Underwater ROV, Dec 2023 – Jun 2025</p><p>I supported planning and delivery across coordination, documentation, budgeting, testing and preparation. I managed a AED 10,000–13,000 budget with 100% accuracy, kept 200+ pages of documentation, and grew the team’s engagement by 60%+.</p></div>
+</article>
+<article class="card k3" data-c="comp"><span class="tag">1st place</span><h3>IROS Underwater ROV</h3><p class="meta">Aug – Oct 2024</p><p>I led software development for the ROV and coordinated technical setup, mission tasks and deliverables across the team during competition rounds.</p></article>
+<article class="card k1" data-c="comp"><span class="tag">Competition</span><h3>IEEE R8 RoboWars Championship 2024</h3><p class="meta">Aug – Nov 2024</p><p>I contributed to the robot’s design and structure, managed AED 3,000+ in budgets with zero discrepancies, wrote 40+ pages of documentation, and lifted engagement by 200%+.</p></article>
+<article class="card k5" data-c="proj"><span class="tag">Project</span><h3>Smart Farming using IoT</h3><p class="meta">Oct – Dec 2024</p><p>An automated farming system with three IoT sensors for soil moisture, temperature and humidity. It improved monitoring accuracy by 50% and cut manual checks by 70%.</p></article>
+<article class="card k4" data-c="proj"><span class="tag">Project</span><h3>ROCKET, Team Jalpari</h3><p class="meta">Feb – Jun 2024</p><p>An underwater float for marine monitoring that moves vertically through a syringe-based buoyancy mechanism, built with linear actuators, 3D-printed parts and waterproof PVC enclosures.</p></article>
+<article class="card k2" data-c="proj"><span class="tag">Project</span><h3>Team BLITZKRIEG, ASHRAE Falcon</h3><p class="meta">Mar – May 2022</p><p>A robotic arm driven by the push and pull of a syringe, able to pick up, move and drop objects.</p></article>
+</div>
+</div></section>
+
+<section id="honors"><div class="wrap">
+<h2>Honors</h2>
+<p class="lede">Three first places with my teams at MAHE Dubai.</p>
+<div class="honors">
+<article class="honor k1"><b class="place">1st</b><h3>IROS Underwater ROV</h3><p class="meta">International Conference on Intelligent Robots and Systems (IROS), Oct 2024</p></article>
+<article class="honor k4"><b class="place">1st</b><h3>UOWD Innovation Fair</h3><p class="meta">University of Wollongong in Dubai, Jun 2024</p></article>
+<article class="honor k3"><b class="place">1st</b><h3>IEEE Student Day</h3><p class="meta">IEEE, May 2024</p></article>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Where I’ve worked</h2>
+<p class="lede">Most recent first.</p>
+<div class="tl">
+<article class="k1"><h3>GRC Analyst</h3><p class="meta">Excelledia Quality Consulting, Doha. May – Sep 2026</p><p>I mapped controls across ISO/IEC 27001:2022, NIST CSF and Saudi regional cybersecurity regulations into one unified set. I also wrote GRC content for ISO Robot, an AI compliance automation platform, and turned regulations into policies, standards, procedures and ISMS documentation.</p></article>
+<article class="k2"><h3>SOC L1 Analyst</h3><p class="meta">Techpace Services, Doha. Oct 2025 – Apr 2026</p><p>I triaged 300+ alerts a month across SIEM and XDR platforms and cut false positives by 30%. I investigated malware, phishing and account compromise, hunted threats with KQL, and tuned detection rules and playbooks to shorten time to detect.</p></article>
+<article class="k4"><h3>Cyber Security Analyst</h3><p class="meta">North Oil Company, Doha. Jan – Jun 2025</p><p>I supported vulnerability management across 3,000+ systems, plus identity and access management and endpoint security. I analysed 200+ phishing emails and built a Python tool that automates cyber threat intelligence reporting.</p></article>
+<article class="k3"><h3>IT Support Engineer</h3><p class="meta">North Oil Company, Doha. Jun – Aug 2024</p><p>I supported 3,000+ onshore and offshore users through the Windows 11 rollout, with a 90%+ satisfaction rating. I also automated malware analysis tasks in Python to speed up SOC triage, and wrote user guides.</p></article>
+<article class="k5"><h3>AI Intern</h3><p class="meta">Power BI and data analysis</p><p>I built Power BI dashboards for financial data, improving reporting efficiency by 40%, and analysed datasets of 5,000 to 50,000+ records.</p></article>
+</div>
+</div></section>
+
+<section id="toolkit"><div class="wrap">
+<h2>My toolkit</h2>
+<p class="lede">What I reach for, in security and in IT support.</p>
+<div class="chips" data-t=".tool" role="group" aria-label="Filter tools">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="cyber" aria-pressed="false">Cybersecurity</button>
+<button class="chip" type="button" data-f="it" aria-pressed="false">IT support</button>
+</div>
+<div class="tools">
+<span class="tool" data-c="cyber">Carbon Black EDR</span><span class="tool" data-c="cyber">Darktrace</span><span class="tool" data-c="cyber">LogRhythm SIEM</span><span class="tool" data-c="cyber">IBM QRadar</span><span class="tool" data-c="cyber">Microsoft Sentinel</span><span class="tool" data-c="cyber">SentinelOne</span><span class="tool" data-c="cyber">Microsoft XDR</span><span class="tool" data-c="cyber">Tenable</span><span class="tool" data-c="cyber">Incident Response</span><span class="tool" data-c="cyber">Security Monitoring</span><span class="tool" data-c="cyber">KQL</span><span class="tool" data-c="cyber">Python</span>
+<span class="tool" data-c="it">Windows 10/11</span><span class="tool" data-c="it">Active Directory</span><span class="tool" data-c="it">Microsoft 365</span><span class="tool" data-c="it">ServiceNow</span><span class="tool" data-c="it">Helpdesk Support</span><span class="tool" data-c="it">Backup and Recovery</span>
+</div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<h2>Certifications</h2>
+<p class="lede">Filter by area.</p>
+<div class="chips" data-t=".cert" role="group" aria-label="Filter certifications">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="gov" aria-pressed="false">Governance and privacy</button>
+<button class="chip" type="button" data-f="sec" aria-pressed="false">Security</button>
+<button class="chip" type="button" data-f="net" aria-pressed="false">Networking, IoT and AI</button>
+</div>
+<ul class="certs">
+<li class="cert" data-c="gov"><strong>Data Privacy</strong><span>Securiti AI, Oct 2026</span></li>
+<li class="cert" data-c="gov"><strong>AI Governance Certification</strong><span>Securiti AI, Sep 2026</span></li>
+<li class="cert" data-c="gov"><strong>Certified Ransomware Protection Officer</strong><span>EU Cyber Academy Company, May 2026</span></li>
+<li class="cert" data-c="gov"><strong>Fundamentals of Governance, Risk and Compliance (GRC)</strong><span>Alison, Jan 2026</span></li>
+<li class="cert" data-c="sec"><strong>Fortinet Network Security Expert Level 1: Certified Associate</strong><span>Fortinet, Nov 2026. Credential ID 1781355045AN</span></li>
+<li class="cert" data-c="sec"><strong>Security Operations Center (SOC)</strong><span>Cisco, Oct 2025</span></li>
+<li class="cert" data-c="sec"><strong>Microsoft Student SOC Program Foundations</strong><span>Microsoft, Jul 2025</span></li>
+<li class="cert" data-c="sec"><strong>Cryptography</strong><span>ISC2, May 2024</span></li>
+<li class="cert" data-c="sec"><strong>Database Security for Cyber Professionals</strong><span>Alison, May 2023</span></li>
+<li class="cert" data-c="net"><strong>CCNAv7: Introduction to Networks</strong><span>Cisco, Dec 2023</span></li>
+<li class="cert" data-c="net"><strong>Introduction to Internet of Things</strong><span>Cisco, Nov 2024</span></li>
+<li class="cert" data-c="net"><strong>Build Basic Generative Adversarial Networks (GANs)</strong><span>DeepLearning.AI, Oct 2024</span></li>
+</ul>
+</div></section>
+
+<div class="contact" id="contact"><div class="wrap">
+<h2>Say hi.</h2>
+<p class="lede">I’m open to GRC, security and AI roles in New Zealand.</p>
+<div class="actions">
+<a class="btn p" href="https://github.com/amannis03" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/aman-nishad-3b4790238" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:amann2803@gmail.com">Email me</a>
+<a class="btn" href="mailto:amann2803@gmail.com?subject=CV%20request">Request my CV</a>
+</div>
+</div></div>
+</main>
+<footer><div class="wrap">Aman Nishad, Christchurch, New Zealand</div></footer>
+
+<script>
+(function(){
+var root=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var th=document.getElementById('theme');
+try{var sv=localStorage.getItem('aman-theme');if(sv==='light'||sv==='dark')root.dataset.theme=sv}catch(e){}
+th.addEventListener('click',function(){var n=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('aman-theme',n)}catch(e){}});
+document.querySelectorAll('.chips').forEach(function(g){
+var items=document.querySelectorAll(g.dataset.t),chips=g.querySelectorAll('.chip');
+chips.forEach(function(c){c.addEventListener('click',function(){
+chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+var f=c.dataset.f;
+items.forEach(function(t){t.hidden=f!=='all'&&t.dataset.c!==f});
+})});
+});
+var rv=document.querySelectorAll('section h2,section .lede,.card,.honor,.certs li,.tool,.edu div,.tl article,.about p,.contact .wrap>*');
+var io='IntersectionObserver' in window&&!still?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1}):null;
+rv.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%5)*70)+'ms';if(io)io.observe(el);else el.classList.add('in')});
+var cv=document.getElementById('sea'),cx=cv.getContext('2d'),hero=cv.parentElement,W=0,H=0,blips=[],pings=[],run=true,G='143,240,164';
+function size(){var d=window.devicePixelRatio||1;W=hero.clientWidth;H=hero.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+blips=[];for(var i=0;i<10;i++)blips.push({a:Math.random()*6.283,r:.15+Math.random()*.8})}
+function ping(x,y){pings.push({x:x,y:y,r:0})}
+function draw(t){
+cx.clearRect(0,0,W,H);
+var ox=W>760?W*.74:W*.5,oy=H*.5,R=Math.min(Math.max(W,H)*.55,640),ang=still?.9:(t/2800)%6.283,i,k;
+cx.lineWidth=1;
+for(k=1;k<=5;k++){cx.strokeStyle='rgba('+G+','+(k%2?.2:.12)+')';cx.beginPath();cx.arc(ox,oy,k*R/5,0,6.283);cx.stroke()}
+cx.strokeStyle='rgba('+G+',.16)';cx.beginPath();cx.moveTo(ox-R,oy);cx.lineTo(ox+R,oy);cx.moveTo(ox,oy-R);cx.lineTo(ox,oy+R);cx.stroke();
+for(k=0;k<30;k++){cx.fillStyle='rgba('+G+','+(.2*(1-k/30))+')';cx.beginPath();cx.moveTo(ox,oy);cx.arc(ox,oy,R,ang-(k+1)*.03,ang-k*.03);cx.closePath();cx.fill()}
+cx.strokeStyle='rgba('+G+',.75)';cx.lineWidth=2;cx.beginPath();cx.moveTo(ox,oy);cx.lineTo(ox+Math.cos(ang)*R,oy+Math.sin(ang)*R);cx.stroke();
+for(i=0;i<blips.length;i++){var b=blips[i],df=((ang-b.a)%6.283+6.283)%6.283,al=still?.8:Math.max(0,1-df/3.4);
+cx.fillStyle='rgba('+G+','+al+')';cx.beginPath();cx.arc(ox+Math.cos(b.a)*b.r*R,oy+Math.sin(b.a)*b.r*R,4.5,0,6.283);cx.fill()}
+for(i=0;i<pings.length;i++){var p=pings[i];p.r+=3;var a=1-p.r/460;if(a<=0){pings.splice(i--,1);continue}
+cx.strokeStyle='rgba(242,184,48,'+(a*.9)+')';cx.lineWidth=2.5;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.stroke()}
+if(run&&!still)requestAnimationFrame(draw);
+}
+size();draw(0);
+addEventListener('resize',function(){size();if(still)draw(0)});
+hero.addEventListener('pointerdown',function(e){var r=hero.getBoundingClientRect();ping(e.clientX-r.left,e.clientY-r.top);if(still)draw(0)});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(draw)}run=v}).observe(hero);
+})();
+</script>
+</body>
+</html>
